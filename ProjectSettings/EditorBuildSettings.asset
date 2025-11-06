@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/P1_VR.unity
+    guid: 654ae6cd5a7fdc94494efc8279b5722b
+  - enabled: 1
+    path: Assets/Practica2_ArturoMeza.unity
+    guid: 1f75bc054bada75439f04f7f08e82e56
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 7536d8022179b89469ec5957dcd16a7a, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 797e921399e854442b4e3d3335cd9769, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 60c977eb94f03104b9f64785f516aacb, type: 2}
+  m_UseUCBPForAssetBundles: 0
